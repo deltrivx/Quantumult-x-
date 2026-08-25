@@ -1,0 +1,6 @@
+# 百度系防唤醒 / 去 App 拦截 / 自动展开全文 (Quantumult X 远程重写订阅)
+# 适用: m.baidu.com, tieba.baidu.com, haokan.baidu.com, zhidao.baidu.com, baijiahao.baidu.com 等
+
+hostname = *.baidu.com
+
+^https?:\/\/(www|m|tieba|haokan|zhidao|baijiahao|mbd)\.baidu\.com\/(.*) url script-response-body https://cdn.jsdelivr.net/gh/deltrivx/Quantumult-X@main/baidu-noapp.js
